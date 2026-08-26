@@ -10,3 +10,5 @@ venv/
 
 # Pytest
 .pytest_cache/
+
+*.log
